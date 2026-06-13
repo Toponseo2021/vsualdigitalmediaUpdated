@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: NXL BYLDR | v4",
+  "description": "The VSUALdigitalmedia Architect Command Center. A high-end ecosystem for strategic rapid execution and territory dominance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
